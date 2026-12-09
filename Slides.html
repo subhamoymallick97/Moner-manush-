@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moner Manush - Sob Golpo Slide</title>
+<style>
+  body{margin:0;font-family:Arial,sans-serif;background:#111827;color:white;display:flex;flex-direction:column;align-items:center;min-height:100vh}
+  h2{text-align:center;color:#fbbf24;margin:15px 0 5px}
+  .top{font-size:13px;color:#9ca3af}
+  .slider{width:92%;max-width:450px;height:520px;position:relative;overflow:hidden;border-radius:20px;background:white;color:#222;margin-top:15px;box-shadow:0 10px 30px rgba(0,0,0,0.4)}
+  .slide{position:absolute;inset:0;padding:25px;display:none;flex-direction:column;justify-content:center;text-align:center}
+  .slide.active{display:flex}
+  .slide h3{font-size:26px;color:#2b6cb0;margin-bottom:10px}
+  .slide .tag{font-size:12px;background:#dbeafe;color:#2b6cb0;padding:5px 12px;border-radius:20px;display:inline-block;margin:0 auto 15px}
+  .slide p{font-size:18px;line-height:1.7}
+  .quote{font-style:italic;color:#7c3aed;font-size:17px;line-height:1.6}
+  .controls{display:flex;gap:15px;margin:18px 0}
+  button{padding:12px 22px;border:none;border-radius:25px;font-size:16px;font-weight:bold;cursor:pointer}
+  .prev{background:#374151;color:white}
+  .next{background:#fbbf24;color:black}
+  .dots{display:flex;gap:8px;margin-bottom:20px}
+  .dot{width:10px;height:10px;border-radius:50%;background:#4b5563;cursor:pointer}
+  .dot.active{background:#fbbf24;width:25px;border-radius:10px}
+  .home{color:#fbbf24;text-decoration:none;margin-bottom:20px}
+</style>
+</head>
+<body>
+<h2>Moner Manush</h2>
+<div class="top">Sob Golpo & Kobita - Slide Kore Poro</div>
+
+<div class="slider" id="slider">
+
+  <!-- SLIDE 1 - OCHENA BRISTI PART 1 -->
+  <div class="slide active">
+    <div class="tag">GOLPO • 1</div>
+    <h3>Ochena Bristi</h3>
+    <p>Ekta chele chilo, naam Rohan. Ekta meye chilo, naam Ishita.</p>
+    <p>Dujoner prothom dekha hoyechilo ekta bristir dine. Rohan bus stop a dariye chilo, haat a ekta choto chata.</p>
+  </div>
+
+  <!-- SLIDE 2 - OCHENA BRISTI PART 2 -->
+  <div class="slide">
+    <div class="tag">GOLPO • 1</div>
+    <h3>Ochena Bristi</h3>
+    <p>Ishita doure eshe oi chatar niche daralo, vijte vijte. Hese bollo, "Ektu jayga debe? Ami puro vije gechi!"</p>
+    <p>Rohan ektu sore giye bollo, "Haa, aso."</p>
+  </div>
+
+  <!-- SLIDE 3 - OCHENA BRISTI PART 3 -->
+  <div class="slide">
+    <div class="tag">GOLPO • 1</div>
+    <h3>Ochena Bristi</h3>
+    <p>Sei din theke tader bondhutto. Prothome sudhu bristi niye kotha, tarpor aste aste jibon niye kotha.</p>
+    <p class="quote">"Kokhono kokhono chup kore pase bosa tai sobcheye boro valobasa hoy."</p>
+  </div>
+
+  <!-- SLIDE 4 - OCHENA BRISTI SES -->
+  <div class="slide">
+    <div class="tag">GOLPO • 1 • SES</div>
+    <h3>Ochena Bristi</h3>
+    <p class="quote">"Rohan, tumi amar jiboner sei bristi, je bristi te vijeo mon kharap hoy na."</p>
+    <p>Rohan aaj o jokhon bristi hoy, oi bus stop a giye daray. Karon kichu opekkha valobasa thekeo sundor hoy.</p>
+    <p><b>~ Samapto ~</b></p>
+  </div>
+
+  <!-- SLIDE 5 - NOTUN KOBITA / GOLPO ADD KORAR JAYGA -->
+  <div class="slide">
+    <div class="tag">KOBITA • 2</div>
+    <h3>Tomar Porer Kobita</h3>
+    <p>Ekhane tomar porer kobita ba golpo likhbe.</p>
+    <p>Amake golpo ta pathale ami ei slide a bosiye debo.</p>
+  </div>
+
+</div>
+
+<div class="controls">
+  <button class="prev" onclick="changeSlide(-1)">← Age</button>
+  <button class="next" onclick="changeSlide(1)">Pore →</button>
+</div>
+<div class="dots" id="dots"></div>
+<a class="home" href="index.html">← Home a Firo Jao</a>
+
+<script>
+let current=0;
+let slides=document.querySelectorAll('.slide');
+let dotsBox=document.getElementById('dots');
+slides.forEach((_,i)=>{
+  let d=document.createElement('div');
+  d.className='dot'+(i==0?' active':'');
+  d.onclick=()=>showSlide(i);
+  dotsBox.appendChild(d);
+});
+function showSlide(n){
+  slides[current].classList.remove('active');
+  document.querySelectorAll('.dot')[current].classList.remove('active');
+  current=(n+slides.length)%slides.length;
+  slides[current].classList.add('active');
+  document.querySelectorAll('.dot')[current].classList.add('active');
+}
+function changeSlide(n){ showSlide(current+n); }
+// Swipe support
+let startX=0;
+let slider=document.getElementById('slider');
+slider.addEventListener('touchstart',e=>{startX=e.touches[0].clientX});
+slider.addEventListener('touchend',e=>{
+  let endX=e.changedTouches[0].clientX;
+  if(startX-endX>50) changeSlide(1);
+  if(endX-startX>50) changeSlide(-1);
+});
+</script>
+</body>
+</html>
