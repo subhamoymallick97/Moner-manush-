@@ -1,90 +1,39 @@
 <!DOCTYPE html>
-<html>
+<html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Moner Manush</title>
 <style>
-body{margin:0;font-family:Georgia,serif;background:#0f0f12;color:#fff;text-align:center}
-header{padding:40px 20px;background:#1a1a2e}
-header h1{font-size:42px;margin:10px 0}
-.card{max-width:600px;margin:25px auto;background:#1c1c22;padding:20px;border-radius:20px}
-.card h2{color:#ff8fa3}
-.card p{line-height:1.9;font-size:18px;white-space:pre-line}
-.pic{width:100%;border-radius:15px;margin-bottom:15px}
-.social a{display:inline-block;margin:5px;padding:10px 20px;background:#e60023;color:#fff;text-decoration:none;border-radius:30px;font-weight:bold}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#0f0f1a;color:white;overflow:hidden}
+.slide{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;animation:fade 1s}
+.slide.active{display:flex}
+@keyframes fade{from{opacity:0;transform:scale(0.98)}to{opacity:1;transform:scale(1)}}
+h1{font-size:42px;margin-bottom:10px}
+h2{font-size:28px;color:#ffd166;margin-bottom:15px}
+p{font-size:18px;line-height:1.7;max-width:650px;opacity:0.9}
+.btn{margin-top:25px;background:#ff4d6d;color:white;border:none;padding:12px 28px;border-radius:30px;font-size:16px;cursor:pointer}
+.dots{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:10}
+.dot{width:10px;height:10px;border-radius:50%;background:#555;cursor:pointer}
+.dot.active{background:white;width:28px;border-radius:20px}
+.arrow{position:fixed;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.2);border:none;color:white;font-size:24px;width:45px;height:45px;border-radius:50%;cursor:pointer;z-index:10}
+.prev{left:12px}.next{right:12px}
+.top{position:fixed;top:15px;left:0;right:0;text-align:center;z-index:10;font-size:13px;letter-spacing:2px;opacity:0.7}
 </style>
 </head>
 <body>
-<header>
-<img src="IMG-20261208-WA7092.jpg" style="width:130px;border-radius:15px;">
+<div class="top">MONER MANUSH • NA BOLA KOTHA</div>
+<div class="slide active" style="background:linear-gradient(135deg,#1a1a3a,#4a1a4a)">
 <h1>Moner Manush</h1>
-<p>Na bola kotha, na lekha kobita...</p>
-<div class="social"><a href="https://pin.it/5cXJz1Zed">Pinterest e Follow Koro</a></div>
-</header>
-
-<div class="card">
-<img class="pic" src="https://images.unsplash.com/photo-1428592953211-077101b2021b?w=800">
-<h2>Tomar Jibon Tomay Firiye Dilam</h2>
-<p>Tomar jibon tomay firiye dilam,
-Amar jibon theke tomay mukti dilam.
-Ekdin tumi cheyechile dhorte amar haat,
-Dhorar poreo chao ekhon charte sei haat.
-Valobese sopno dekhale, sekhale dekhte sopno,
-Ekhon tumi jani na keno vangcho sei sopno.
-Tumi valo theko, etai sesh prarthona...</p>
+<h2>Na bola kotha, na lekha kobita...</h2>
+<p>Tomar moner sob na bola golpo ekhane slide hoye asbe.<br>Ekta slide, ekta golpo.</p>
+<button class="btn" onclick="nextSlide()">Golpo Suru Koro →</button>
 </div>
-
-<div class="card">
-<img class="pic" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800">
-<h2>Na Bola Prem</h2>
-<p>Tomay dekhle mon ta kemon kore,
-Bolte cheyeo bola hoy na aar.
-Chokher vashay lekha thake kotha,
-Tobu mukhe ase na barbar.
-Tumi dure, tobu kachei acho,
-Hridoyer ek kone basa bedhe.
-Valobasa ki sobsomoy paoya?
-Kokhono kokhono sudhui valo lege.</p>
+<div class="slide" style="background:linear-gradient(135deg,#0f3460,#16213e)">
+<h1>🌧️ Ochena Bristi</h1>
+<p>Ekdin hothat bristi elo.<br>Sei bristite ekta ochena manush er sathe dekha holo.<br>Sei din theke mon ta ar ager moto nei...</p>
 </div>
-
-<div class="card">
-<img class="pic" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800">
-<h2>Na Peye O Chaoa</h2>
-<p>Na peyeo tomay chailam,
-Na peyeo tomay valobaslam.
-Tumi amar hobe na jenei,
-Tobu tomar jonno swapno sajalam.
-Paoa ta ki sobsomoy dorkar?
-Chaoa tai to asol valobasa.
-Tumi dure thakleo kachei acho,
-Eitai amar sesh vorosa.</p>
-</div>
-
-<div class="card">
-<img class="pic" src="https://images.unsplash.com/photo-1476900543704-4312b78632f8?w=800">
-<h2>Sukhe Thako</h2>
-<p>Tumi chole gecho, jetei hoto,
-Ami atkalam na tobu.
-Valobasa mane to dhore rakha noy,
-Valobasa mane chere deoa tobu.
-Tumi jekhanei thako, jekhanei jao,
-Amar doa thakbe sathe.
-Ami na thakleo, amar valobasa thakbe,
-Sukhe thako tumi, ei prarthona rate.</p>
-</div>
-
-<div class="card">
-<h2>Na Peye O Chaoa, Tobu Sukhe Thako</h2>
-<p>Na peyeo tomay chailam ami,
-Sukhe thako tumi etai chailam.
-Amar hobe na jenei valobaslam,
-Tobu tomar khushi tai to chailam.
-Tumi hasle amar mon ta hase,
-Tumi kadle amar buk ta fete jay.
-Na peyeo chaoa tai amar valobasa,
-Sukhe thako tumi, etai sesh chaoa.</p>
-</div>
-
-</body>
-</html>
+<div class="slide" style="background:linear-gradient(135deg,#2d0a4a,#6a1b4d)">
+<h1>💌 Na Bola Chithi</h1>
+<p>Ekta chithi lekha hoyechilo, kintu pathano hoyni.<br>Sei chithi ta aajo
