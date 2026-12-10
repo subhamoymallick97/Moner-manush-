@@ -5,53 +5,98 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Moner Manush</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#0f0f1a;color:white;overflow:hidden}
-.slide{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;animation:fade 1s}
-.slide.active{display:flex}
-@keyframes fade{from{opacity:0;transform:scale(0.98)}to{opacity:1;transform:scale(1)}}
-h1{font-size:42px;margin-bottom:10px}
-h2{font-size:28px;color:#ffd166;margin-bottom:15px}
-p{font-size:18px;line-height:1.7;max-width:650px;opacity:0.9}
-.btn{margin-top:25px;background:#ff4d6d;color:white;border:none;padding:12px 28px;border-radius:30px;font-size:16px;cursor:pointer}
-.dots{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:10}
-.dot{width:10px;height:10px;border-radius:50%;background:#555;cursor:pointer}
-.dot.active{background:white;width:28px;border-radius:20px}
-.arrow{position:fixed;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.2);border:none;color:white;font-size:24px;width:45px;height:45px;border-radius:50%;cursor:pointer;z-index:10}
-.prev{left:12px}.next{right:12px}
-.top{position:fixed;top:15px;left:0;right:0;text-align:center;z-index:10;font-size:13px;letter-spacing:2px;opacity:0.7}
+body{margin:0;font-family:Arial;background:#fff5f7;color:#333;text-align:center}
+header{background:#ff4d6d;color:white;padding:25px 10px}
+header h1{margin:0;font-size:32px}
+header p{margin:5px 0 0}
+nav{margin:15px 0}
+nav button{background:white;border:2px solid #ff4d6d;color:#ff4d6d;padding:10px 18px;margin:5px;border-radius:25px;font-size:16px;cursor:pointer}
+nav button.active{background:#ff4d6d;color:white}
+.card{background:white;margin:15px;padding:20px;border-radius:15px;box-shadow:0 2px 10px rgba(0,0,0,0.1);text-align:left}
+.card h2{color:#ff4d6d;margin-top:0}
+.card p{line-height:1.8;white-space:pre-line}
+.hidden{display:none}
+.home-btn{background:#ff4d6d;color:white;border:none;padding:14px 25px;border-radius:30px;font-size:18px;margin-top:20px;cursor:pointer}
 </style>
 </head>
 <body>
-<div class="top">MONER MANUSH • NA BOLA KOTHA</div>
-<div class="slide active" style="background:linear-gradient(135deg,#1a1a3a,#4a1a4a)">
-<h1>Moner Manush</h1>
-<h2>Na bola kotha, na lekha kobita...</h2>
-<p>Tomar moner sob na bola golpo ekhane slide hoye asbe.<br>Ekta slide, ekta golpo.</p>
-<button class="btn" onclick="nextSlide()">Golpo Suru Koro →</button>
+
+<header>
+<h1>❤️ Moner Manush ❤️</h1>
+<p>Tomar jonno lekha kichu kotha</p>
+</header>
+
+<nav>
+<button onclick="show('home')" id="b-home" class="active">Home</button>
+<button onclick="show('kobita')" id="b-kobita">Kobita</button>
+<button onclick="show('chithi')" id="b-chithi">Chithi</button>
+</nav>
+
+<div id="home">
+<div class="card" style="text-align:center">
+<h2>Welcome 🤍</h2>
+<p style="text-align:center">Ei website ta sudhu tomar jonno banano.
+Upor theke Kobita te click koro.</p>
+<button class="home-btn" onclick="show('kobita')">Kobita Poro 💌</button>
 </div>
-<div class="slide" style="background:linear-gradient(135deg,#0f3460,#16213e)">
-<h1>🌧️ Ochena Bristi</h1>
-<p>Ekdin hothat bristi elo.<br>Sei bristite ekta ochena manush er sathe dekha holo.<br>Sei din theke mon ta ar ager moto nei...</p>
 </div>
-<div class="slide" style="background:linear-gradient(135deg,#2d0a4a,#6a1b4d)">
-<h1>💌 Na Bola Chithi</h1>
-<p>Ekta chithi lekha hoyechilo, kintu pathano hoyni.<br>Sei chithi ta aajo
+
+<div id="kobita" class="hidden">
+<div class="card">
+<h2>1. Tomar Jibon Tomay Firiye Dilam</h2>
+<p>Tomar jibon tomay firiye dilam,
+Amar jototuku chilo, sob tuku dilam.
+
+Tumi haslei amar sokal hoy,
+Tumi kandale amar rat furoy.
+
+Tumi dure geleo, moner kache thako,
+Tumi na thakleo, amar hoye thako.</p>
 </div>
+
+<div class="card">
+<h2>2. Ochena Bristi</h2>
+<p>Ochena bristi te bheja sei din,
+Tomar hat dhore hat te cheyechilam.
+
+Bristi thameni, tumi o thamoni,
+Moner vitore tumi ekhono roye gecho.</p>
+</div>
+
+<div class="card">
+<h2>3. Moner Manush</h2>
+<p>Tumi amar moner manush,
+Tomay chara sob faka lage.
+
+Tumi aslei mon ta bhore jay,
+Tumi haslei duniya ta sundor lage.</p>
+</div>
+</div>
+
+<div id="chithi" class="hidden">
+<div class="card">
+<h2>Ekta Chithi Tomar Jonno 💌</h2>
+<p>Priyo,
+
+Jani onek kotha bola hoyni.
+Kintu ei tuku jeno, tumi amar kache onek dami.
+
+Valo theko, hasi mukhe theko.
+- Tomar Moner Manush</p>
+</div>
+</div>
+
 <script>
-let current = 0;
-let slides = document.querySelectorAll('.slide');
-function nextSlide(){
-slides[current].style.display = 'none';
-current = (current + 1) % slides.length;
-slides[current].style.display = 'flex';
+function show(id){
+document.getElementById('home').classList.add('hidden');
+document.getElementById('kobita').classList.add('hidden');
+document.getElementById('chithi').classList.add('hidden');
+document.getElementById(id).classList.remove('hidden');
+document.getElementById('b-home').classList.remove('active');
+document.getElementById('b-kobita').classList.remove('active');
+document.getElementById('b-chithi').classList.remove('active');
+document.getElementById('b-'+id).classList.add('active');
 }
-function prevSlide(){
-slides[current].style.display = 'none';
-current = (current - 1 + slides.length) % slides.length;
-slides[current].style.display = 'flex';
-}
-slides.forEach((s,i)=>{ if(i!=0) s.style.display='none'; });
 </script>
 </body>
 </html>
