@@ -37,4 +37,21 @@ p{font-size:18px;line-height:1.7;max-width:650px;opacity:0.9}
 <div class="slide" style="background:linear-gradient(135deg,#2d0a4a,#6a1b4d)">
 <h1>💌 Na Bola Chithi</h1>
 <p>Ekta chithi lekha hoyechilo, kintu pathano hoyni.<br>Sei chithi ta aajo
-  
+</div>
+<script>
+let current = 0;
+let slides = document.querySelectorAll('.slide');
+function nextSlide(){
+slides[current].style.display = 'none';
+current = (current + 1) % slides.length;
+slides[current].style.display = 'flex';
+}
+function prevSlide(){
+slides[current].style.display = 'none';
+current = (current - 1 + slides.length) % slides.length;
+slides[current].style.display = 'flex';
+}
+slides.forEach((s,i)=>{ if(i!=0) s.style.display='none'; });
+</script>
+</body>
+</html>
