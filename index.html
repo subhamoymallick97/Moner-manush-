@@ -7,94 +7,19 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
 body{background:#1a1a2e}
-header{background:#111;color:#fff;text-align:center;padding:14px;position:sticky;top:0;z-index:10}
+header{background:#111;color:#fff;text-align:center;padding:14px;position:sticky;top:0}
 header b{color:#ffcc00;font-size:20px}
-.lang{display:flex;justify-content:center;gap:8px;padding:10px;background:#222;position:sticky;top:52px;z-index:10}
+.lang{display:flex;justify-content:center;gap:8px;padding:10px;background:#222;position:sticky;top:52px}
 .lang button{padding:10px 18px;border:none;border-radius:20px;font-weight:bold;background:#444;color:#fff}
 .lang button.active{background:#ffcc00;color:#111}
-.book{max-width:550px;margin:15px auto;background:#fffdf5;border-radius:12px;overflow:hidden;min-height:400px}
-.cover-img{width:100%;display:block}
-.lang-box{padding:22px;line-height:1.9;display:none}
-.lang-box.show{display:block !important}
-.book h2{color:#c0392b;margin:10px 0 8px;border-bottom:2px solid #ffcc00;padding-bottom:5px}
-.book p{color:#444;margin-bottom:12px}
+.book{max-width:550px;margin:15px auto;background:#fffdf5;border-radius:12px;padding:22px;line-height:1.8}
+.book h2{color:#c0392b;margin:15px 0 8px}
+.book p{color:#444;margin-bottom:11px}
 .quote{background:#fff3cd;border-left:4px solid #ffcc00;padding:12px;border-radius:8px;font-style:italic}
 .moral{background:#111;color:#fff;padding:16px;border-radius:12px;text-align:center;margin-top:15px}
 footer{text-align:center;color:#888;font-size:12px;padding:18px}
-.ch-page{display:none;animation:flip .4s ease}
-.ch-page.show{display:block}
-@keyframes flip{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:translateX(0)}}
-.page-nav{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:#fffdf5;border-top:1px solid #eee}
-.page-nav button{padding:10px 20px;border:none;border-radius:20px;background:#111;color:#fff;font-weight:bold;cursor:pointer}
-.page-nav button:disabled{opacity:.3}
-.page-nav b{font-size:14px;color:#c0392b}
-/* BACKGROUND PIC - DEEP + TRANSPARENT LEKHA */
-.ch-page{
-background-size:cover !important;
-background-position:center !important;
-background-color:rgba(0,0,0,0.35) !important;
-background-blend-mode:darken !important;
-padding:28px 22px !important;
-min-height:420px;
-}
-#box-bn .ch-page:nth-child(2), #box-hi .ch-page:nth-child(2), #box-en .ch-page:nth-child(2){
-background-image:url('https://images.unsplash.com/photo-1428592953211-077101b2021b?w=800&q=80') !important;
-}
-#box-bn .ch-page:nth-child(3), #box-hi .ch-page:nth-child(3), #box-en .ch-page:nth-child(3){
-background-image:url('https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80') !important;
-}
-#box-bn .ch-page:nth-child(4), #box-hi .ch-page:nth-child(4), #box-en .ch-page:nth-child(4){
-background-image:url('https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?w=800&q=80') !important;
-}
-#box-bn .ch-page:nth-child(5), #box-hi .ch-page:nth-child(5), #box-en .ch-page:nth-child(5){
-background-image:url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800&q=80') !important;
-}
-#box-bn .ch-page:nth-child(6), #box-hi .ch-page:nth-child(6), #box-en .ch-page:nth-child(6){
-background-image:url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800&q=80') !important;
-}
-#box-bn .ch-page:nth-child(7), #box-hi .ch-page:nth-child(7), #box-en .ch-page:nth-child(7){
-background-image:url('https://images.unsplash.com/photo-1502139214982-d0ad755818d8?w=800&q=80') !important;
-}
-#box-bn .ch-page:nth-child(8), #box-hi .ch-page:nth-child(8), #box-en .ch-page:nth-child(8){
-background-image:url('https://images.unsplash.com/photo-1483347756197-71ef80e95f73?w=800&q=80') !important;
-}
-#box-bn .ch-page:nth-child(9), #box-hi .ch-page:nth-child(9), #box-en .ch-page:nth-child(9){
-background-image:url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80') !important;
-}
-#box-bn .ch-page:nth-child(10), #box-hi .ch-page:nth-child(10), #box-en .ch-page:nth-child(10){
-background-image:url('https://images.unsplash.com/photo-1476820865390-c52aeebb9891?w=800&q=80') !important;
-}
-.ch-page h2{
-background:transparent !important;
-color:#fff !important;
-padding:0;
-border:none;
-text-shadow:2px 2px 8px #000, 0 0 10px #000;
-font-size:26px;
-}
-.ch-page p{
-background:transparent !important;
-padding:0;
-border-radius:0;
-color:#fff !important;
-font-weight:700;
-box-shadow:none !important;
-text-shadow:2px 2px 6px #000, 0 0 8px #000;
-font-size:16px;
-line-height:1.9;
-}
-.ch-page .quote{
-background:transparent !important;
-border-left:3px solid #ffcc00;
-color:#ffcc00 !important;
-text-shadow:2px 2px 6px #000;
-font-weight:bold;
-}
-.ch-page .moral{
-background:transparent !important;
-color:#fff !important;
-text-shadow:2px 2px 6px #000;
-}
+.lang-box{display:none}
+.lang-box.show{display:block}
 </style>
 </head>
 <body>
@@ -104,82 +29,191 @@ text-shadow:2px 2px 6px #000;
 <button id="b-hi" onclick="showLang('hi')">Hindi</button>
 <button id="b-en" onclick="showLang('en')">English</button>
 </div>
+
 <div class="book">
-<img class="cover-img" src="cover.jpg.jpg" alt="Moner Manush Cover">
 
-<!-- BENGALI -->
+<!-- ============ BENGALI ============ -->
 <div id="box-bn" class="lang-box show">
-<div class="ch-page show"><h2>Moner Manush - Rohan ar Tithi</h2><p><b>Move On Bollei Ki Move On Kora Jay?</b></p><p><b>Character:</b> Rohan, Tithi, Vishal, Vivaan</p><div class="quote">Ei boi ta sei sob manush er jonno, jara sotti valobeseo peye othe ni.</div><p>👉 Next e click kore golpo suru koro</p></div>
-<div class="ch-page"><h2>Chapter 1</h2><p>Rohan chilo ekta samanno family r chele. Kom boyosei job peyechilo. Prem kore biye korechilo. Prothom din gulo te sob kichu khub sundor chilo. Rohan vabto, ebar jibon ta guchiye jabe.</p><p>Kintu biyer 1 bochor por theke paribarik jhamela, roj kar opoman suru holo. Choto choto kotha niye roj jhogra hoto. Rohan chup chap sob sojjo korto, kauke kichu bolto na.</p><p>Er modhye tader ekta baby boy holo. Rohan vablo, baby ele hoyto sob thik hoye jabe. Baby ke buk e niye se abar notun kore sopno dekhte suru korlo.</p></div>
-<div class="ch-page"><h2>Chapter 2</h2><p>Hothat oi jhamelar jibon e Tithi bole ekta meyer agomon holo. Se chilo unmarried. Tar sathe prothom dekha tei Rohan er mone hoyechilo, ei meye ta onno rokom.</p><p>Rohan take sob bole dilo. Nijer songsar er kosto, nijer mon er chap, sob kichu. Tithi khub mon diye sunto. Kokhono hasato, kokhono chup kore santona dito.</p><p>Sei theke tara khub valo bondhu holo. Sara din kotha hoto. Rohan mone mone Tithi ke khub pochondo korto, tobuo lojja te bolte parto na. Se janto, se bibahito, ei kotha bola thik hobe na.</p></div>
-<div class="ch-page"><h2>Chapter 3</h2><p>Ekdin emotional hoye Tithi Rohan ke bole fello, se take valobase. Kotha ta sune Rohan er buk er vitor ta kemon kore uthlo. Se bujhte parlo na ki bolbe.</p><p>Rohan khusi te attohara. Eto din er koster por mone holo keu take sotti bujhlo. Sob friends ra bolto, Tomra made for each other.</p><p>Kintu Rohan janto, ei khusi besi din thakbe na. Tar jibon e eto jhamela, ei khusi ke se dhore rakhte parbe to? Tobuo sei din gulo chilo tar jibon er sobcheye sundor din.</p></div>
-<div class="ch-page"><h2>Chapter 4</h2><p>Sekhane Vishal bole ekjon elo tader majhkhane. Prothom e Rohan bujhte pareni, Vishal ke. Se vabto Vishal sudhu ekta bondhu.</p><p>Hothat Tithi janai Rohan ke, aj tar biye. Kotha ta sune Rohan er payer tolar mati sore gelo. Se bar bar jigges korchilo, Tithi tumi moja korcho to?</p><p>Rohan pagol er moto korchilo. Porer din Tithi r fulsojja. Sedino Rohan osohai. Se sudhu dure theke kadlo. Tar valobasa ke se aatke rakhte parlo na.</p></div>
-<div class="ch-page"><h2>Chapter 5</h2><p>Pore kannakati kore tara abar jogajog korlo. Tithi bollo, se Rohan ke vulte pareni. Rohan o bollo, se Tithi ke chara thakte parchena.</p><p>Kosto sojjo korte na pere Rohan ekdin nijer barite sob bole dilo Tithi r bapare. Se vablo, sotti ta bole dile mon ta halka hobe, sobai take bujhbe.</p><p>Ar setai chilo Rohan er jibon er sobcheye boro vul. Tarpor theke Rohan er jibon hoye gelo norok. Barir lok, sobai take vul bujhlo. Roj opoman, roj jhogra suru holo.</p></div>
-<div class="ch-page"><h2>Chapter 6</h2><p>Er modhye Tithi r ghore ekta chotto pran ase - Vivaan. Vivaan er kotha sune Rohan aro venge porlo. Se vablo, ebar Tithi sotti onner hoye gelo.</p><p>Kintu Tithi ke valobasto bole take kosto bujhte dito na. Se Tithi ke bolto, tumi sukhi thako, ami thik achi. Kintu rate eka eka se khub kadto.</p><p>Tara abar future a ek hobar sopno dekhte laglo. Tithi bolechilo, age stable hou. Rohan vablo, thik ache, ami stable hobo, tarpor Tithi ke niye jabo. Sei asa niye se wait korte laglo.</p></div>
-<div class="ch-page"><h2>Chapter 7</h2><p>Kichu bochor por jokhon Rohan free holo, se Tithi r kache gelo. Buk e onek asa niye gelo. Vablo, ebar Tithi ke sob bolbe, ebar sob thik hobe.</p><p>Seddin surprise wait korchilo. Tithi bollo, tar jibon e se sukhi, ei jibon fele se jete chai na. Kotha ta sune Rohan er buk ta venge gelo.</p><p>Rohan ke bollo tar o move on kora uchit. Bole phone kete dilo, ar kono phone elo na. Rohan bar bar phone korlo, kintu Tithi ar phone tul lo na. Rohan er ses asa tao ses hoye gelo.</p></div>
-<div class="ch-page"><h2>Chapter 8</h2><p>Move on bollei ki kora jay? Jodi move on kora etoi soja hoto, tahole to sobai bhule jeto. Rohan to parlo na.</p><p>Rohan wait korte korte ekdin manosik varsommo hariye fello. Age je chele ta sobai ke hasato, se ekhon chup chap hoye gelo. Khaoa, ghum, sob chere dilo.</p><p>Ekhon se rastai pagol er moto pore thake. Ar Tithi, Vishal ar Vivaan ke niye sukhi. Ekdin vagger jore Rohan er obostha Tithi jante pare. Sune Tithi r buk ta kemon kore othe, kintu tokhon onek deri hoye geche.</p></div>
-<div class="ch-page"><h2>Ses - Photo Ar Smriti</h2><p>Rohan ar kono din valo holo na. Ekdin se prithibi chere chole gelo. Chup chap, kono ovijog na kore. Kauke dos dilo na.</p><p>Tithi r kache roye gelo Rohan er ekta photo ar kichu smriti. Photo ta Tithi almari te jotno kore rekhe diyeche. Majhe majhe sobai ghumiye porle photo ta ber kore dekhe, ar bole, Rohan, tumi thakle aj sob ta onno rokom hoto.</p><p>Rohan er jonno Tithi r mon e ekta jayga sara jibon thakbe. Keu janbe na, sudhu Tithi janbe, se Rohan ke koto ta valobasto.</p><div class="moral">Manush chole jay, kintu photo ar smriti roye jay.<br>Valobasa mane sathe thaka noy,<br>Valobasa mane chole jawar poreo, karor almari te, karor mon e, ekta photo hoye beche thaka.<br><br>❤️ - SES -</div></div>
+<h2>Moner Manush - Rohan ar Tithi</h2>
+<p><b>Move On Bollei Ki Move On Kora Jay?</b></p>
+<p><b>Character:</b><br>Rohan<br>Tithi<br>Vishal<br>Vivaan - Vivaan (Tithi r chele)</p>
+<div class="quote">Ei boi ta sei sob manush er jonno, jara sotti valobeseo peye othe ni.</div>
+<h2>Chapter 1</h2>
+<p>Rohan chilo ekta samanno family r chele. Kom boyosei job peyechilo. Choto bela theke se khub dayittoban chilo. Baba-ma ke khusi rakhai chilo tar jibon er sobcheye boro sopno.</p>
+<p>Prem kore biye korechilo. Prothom mas gulo swapner moto chilo. Notun songsar, notun sopno, sob kichu sundor lagchilo. Rohan vabto, ebar jibon ta thik hoye jabe.</p>
+<p>Tarpor aste aste bujhlo biye mane sudhu valobasa noy, onek dayitto. Protidin er khoroch, poribar er chap, sob miliye Rohan hapiye uthchilo.</p>
+<p>Poribar er sobai ke khusi rakhte giye Rohan nijeke hariye felchilo. Tobuo se hasi mukhe sob sojjo korto. Kauke bujhte dito na se koto ta kosto te ache.</p>
+<h2>Chapter 2</h2>
+<p>Biyer 1 bochor por theke paribarik jhamela, roj kar opoman suru holo. Choto choto kotha niye jhogra, roj kar osanti. Rohan er mon venge jachilo.</p>
+<p>Er modhye tader ekta baby boy holo. Rohan vablo baby ele sob thik hoye jabe. Baby ke kole niye se notun kore bachte chailo.</p>
+<p>Kintu chap aro barlo. Taka r ovab, songsar er chap, sob miliye Rohan er dom bondho hoye aschilo. Rate ghum asto na, sudhu chinta hoto.</p>
+<p>Rohan vitor theke venge jachilo, kintu kauke bolte parto na. Sobai vabto se khub sukhi, kintu vitor e se eka hoye jachilo.</p>
+<h2>Chapter 3</h2>
+<p>Hothat oi jhamelar jibon e Tithi bole ekta meyer agomon holo. Se chilo unmarried, hasi khusi meye. Tar hasi te ekta alada jadu chilo.</p>
+<p>Prothom e sudhu bondhutto chilo. Kintu aste aste Rohan take sob bole dilo. Nijer kosto, nijer jibon er sob kotha. Tithi chup kore sunto, kokhono hasato, kokhono santona dito.</p>
+<p>Sei theke tara khub valo bondhu holo. Sara din kotha, rate deri porjonto chat. Rohan abar haste sikhechilo.</p>
+<p>Rohan mone mone Tithi ke khub pochondo korto, tobuo lojja te bolte parto na. Se janto se bibahito, ei valobasa vul hote pare. Tai mon er kotha mon ei rekhe dito.</p>
+<h2>Chapter 4</h2>
+<p>Ekdin emotional hoye Tithi Rohan ke bole fello, se take valobase. Sei din Rohan er jibon bodle gelo. Se bujhte parlo na hasbe na kadbe.</p>
+<p>Rohan khusi te attohara. Tar mone holo eto din er sob kosto ses hoye gelo. Tithi ke peye se notun jibon pelo.</p>
+<p>Sob friends ra bolto, Tomra made for each other. Sobai tader juti ke dekhe khusi hoto. Rohan er chokhe abar sopno fire esechilo.</p>
+<p>Kintu Rohan janto, ei khusi besi din thakbe na. Tobuo sei din gulo chilo Rohan er jibon er sobcheye sundor din. Sei din gulo se kono din vulte parbe na.</p>
+<h2>Chapter 5</h2>
+<p>Sekhane Vishal bole ekjon elo tader majhkhane.</p>
+<p>Hothat Tithi janai Rohan ke, aj tar biye. Kotha ta sune Rohan er matha ghure gelo. Se vabte parlo na Tithi eta ki bolche.</p>
+<p>Tithi r biyer din Rohan ki korbe bujhte parchilo na. Kemon ekta pagol er moto korchilo o. Bar bar phone ta hat e nicchilo, abar rekhe dicchilo. Keu atke rakhte parchilo na oke.</p>
+<p>Ses e sojjo korte na pere sedin onek nesha kore ghumiye porlo Rohan.</p>
+<p>Porer din Tithi r fulsojja. Sedino Rohan osohai, kichu korte parlo na. Sudhu dure theke chokher jol fello. Tar valobasa ke onner hate tule dite holo.</p>
+<h2>Chapter 6</h2>
+<p>Pore kannakati kore tara abar jogajog korlo. Tithi bollo se Rohan ke vulte pareni. Rohan o take vulte pareni.</p>
+<p>Kosto sojjo korte na pere Rohan ekdin nijer barite sob bole dilo Tithi r bapare. Se vablo sotti bolle mon halka hobe.</p>
+<p>Ar setai chilo Rohan er jibon er sobcheye boro vul. Tarpor theke Rohan er jibon hoye gelo norok. Sobai take vul bujhlo, opoman korlo.</p>
+<p>Rohan er khawa, ghum sob bondho hoye gelo. Se eka hoye gelo. Jader jonno se sob korechilo, tarai take dure soriye dilo.</p>
+<h2>Chapter 7</h2>
+<p>Er modhye Tithi r ghore ekta chotto pran ase - Vivaan. Vivaan er khobor sune Rohan aro venge porlo.</p>
+<p>Se vablo, ebar sotti Tithi onner hoye gelo. Vivaan er sathe Tithi r notun jibon suru holo. Rohan er ar kono jayga roilo na.</p>
+<p>Kintu Tithi ke valobasto bole take kosto bujhte dito na. Se Tithi ke bolto, tumi sukhi thako, ami thik achi. Kintu vitor e se ses hoye jachilo.</p>
+<p>Tara abar future a ek hobar sopno dekhte laglo. Tithi bolechilo, age stable hou. Rohan wait korte laglo. Se vablo ekdin sob thik hobe, ekdin Tithi fire asbe.</p>
+<h2>Chapter 8</h2>
+<p>Kichu bochor por, sob kichu theke free hoye Rohan abar stable holo life e. Nijeke guchiye nilo, kaj e mon dilo, ebar se puro puri toiri Tithi r daitto nebar jonno.</p>
+<p>Tarpor Tithi r kache elo, buk vora asa niye. Vablo, ebar hoyto sob thik hobe.</p>
+<p>Kintu sedin surprise wait korchilo. Tithi bollo, tar jibon e se sukhi, ei jibon fele se jete chai na. Rohan ke bollo tar o move on kora uchit.</p>
+<p>Bole phone kete dilo, ar kono phone elo na. Rohan er jibon er ses asa tao ses hoye gelo.</p>
+<p>Move on bollei ki kora jay? Rohan wait korte korte ekdin manosik varsommo hariye fello. Ekhon se rastai pagol er moto pore thake.</p>
+<p>Ekdin vagger jore onno karo theke Tithi jante pare Rohan er ei obostha. Sune Tithi ar thakte parlo na. Se chute gelo Rohan er kache.</p>
+<p>Tithi Rohan ke niye elo. Tar treatment korate laglo. Prottek din dekha korte jeto, tar jonno khabar anto, jotno korto. Tithi pran diye chesta korlo Rohan ke sustho korar.</p>
+<p>Kintu Rohan ar sustho holo na...</p>
+<p>Ekdin Rohan chup chap prithibi chere chole gelo. Kono ovijog na kore. Kauke dos dilo na.</p>
+<h2>Ses - Photo Ar Smriti</h2>
+<p>Tithi r kache roye gelo Rohan er ekta photo ar kichu smriti. Photo ta Tithi almari te jotno kore rekhe diyeche. Majhe majhe sobai ghumiye porle photo ta ber kore dekhe, ar bole, Rohan, tumi thakle aj sob ta onno rokom hoto.</p>
+<p>Rohan er jonno Tithi r mon e ekta jayga sara jibon thakbe. Keu janbe na, keu bujhbe na, sudhu Tithi janbe Rohan ke se koto ta valobasto.</p>
+<div class="moral">Manush chole jay, kintu photo ar smriti roye jay.<br>Valobasa mane sathe thaka noy,<br>Valobasa mane chole jawar poreo, karor almari te, karor mon e, ekta photo hoye beche thaka.<br><br>❤️ - SES -</div>
 </div>
 
-<!-- HINDI -->
+<!-- ============ HINDI ============ -->
 <div id="box-hi" class="lang-box">
-<div class="ch-page show"><h2>मन के इंसान - Rohan aur Tithi</h2><p><b>Move On Kehne Se Kya Move On Ho Jata Hai?</b></p><p><b>Character:</b> Rohan, Tithi, Vishal, Vivaan</p><div class="quote">Ye kitab un sab logo ke liye hai, jinhone sachcha pyaar karke bhi paya nahi.</div><p>👉 Next par click karke kahani shuru karo</p></div>
-<div class="ch-page"><h2>Chapter 1</h2><p>Rohan ek sadharan family ka ladka tha. Kam umar me job mil gaya. Prem karke shaadi ki. Shuru ke din bahut sundar the. Rohan ko laga ab zindagi sambhal jayegi.</p><p>Lekin shaadi ke 1 saal baad se ghar me jhagda, roz ka apmaan shuru hua. Chhoti chhoti baat par roz jhagda hota tha. Rohan chup chaap sab seh raha tha, kisi ko kuch bolta nahi tha.</p><p>Beech me unka ek baby boy hua. Rohan ne socha baby se sab thik ho jayega. Baby ko seene se laga kar usne phir se sapne dekhne shuru kiye.</p></div>
-<div class="ch-page"><h2>Chapter 2</h2><p>Tabhi uski zindagi me Tithi naam ki ladki aayi. Wo unmarried thi. Pehli mulakat me hi Rohan ko laga, ye ladki alag hai.</p><p>Rohan ne use sab bata diya. Apne ghar ka dard, apne man ka bojh, sab kuch. Tithi bahut dhyan se sunti thi. Kabhi hasati thi, kabhi chup chaap dilasa deti thi.</p><p>Us din se wo bahut acche dost ban gaye. Sara din baat hoti thi. Rohan man hi man me Tithi ko bahut pasand karta tha, phir bhi sharam se bol nahi pata tha. Wo janta tha, wo shaadi shuda hai, ye baat bolna thik nahi hoga.</p></div>
-<div class="ch-page"><h2>Chapter 3</h2><p>Ek din bahut emotional hokar Tithi ne Rohan se keh diya, wo usse pyaar karti hai. Baat sun kar Rohan ka dil zor se dhadakne laga. Wo samajh nahi paya kya bole.</p><p>Rohan khushi se pagal ho gaya. Itne din ke dard ke baad laga kisi ne use sach me samjha. Sab dost kehte the, Tum dono made for each other ho.</p><p>Lekin Rohan janta tha, ye khushi zyada din nahi rahegi. Uski zindagi me itna jhamela hai, is khushi ko wo sambhal payega kya? Phir bhi wo din uski zindagi ke sabse sundar din the.</p></div>
-<div class="ch-page"><h2>Chapter 4</h2><p>Wahan Vishal naam ka ek aadmi unke beech aa gaya. Pehle Rohan samajh nahi paya, Vishal kaun hai. Usne socha Vishal sirf ek dost hai.</p><p>Achanak Tithi ne Rohan ko bataya, aaj uski shaadi hai. Baat sun kar Rohan ke pair ke neeche se zameen khisak gayi. Wo bar bar pooch raha tha, Tithi tum mazak kar rahi ho na?</p><p>Rohan pagal jaisa ho gaya. Agle din Tithi ki suhaag raat thi. Us din bhi Rohan bebas tha. Wo sirf door se roya. Apne pyaar ko wo rok nahi paya.</p></div>
-<div class="ch-page"><h2>Chapter 5</h2><p>Baad me bahut rone ke baad wo phir mile. Tithi ne kaha wo Rohan ko bhool nahi payi. Rohan ne bhi kaha, wo Tithi ke bina reh nahi pa raha hai.</p><p>Lekin ye dard seh na pa kar ek din Rohan ne apne ghar me Tithi ke baare me sab bata diya. Usne socha, sach bolne se man halka hoga, sab use samjhenge.</p><p>Aur wahi thi Rohan ki zindagi ki sabse badi galti. Uske baad se Rohan ki zindagi nark ban gayi. Ghar ke log, sab ne use galat samjha. Roz apmaan, roz jhagda shuru ho gaya.</p></div>
-<div class="ch-page"><h2>Chapter 6</h2><p>Beech me Tithi ke ghar ek chhota sa jaan aaya - Vivaan. Vivaan ki baat sun kar Rohan aur toot gaya. Usne socha, ab Tithi sach me doosre ki ho gayi.</p><p>Lekin Tithi se bahut pyaar karta tha isliye use apna dard samajhne nahi diya. Wo Tithi se kehta tha, tum khush raho, main thik hoon. Lekin raat me akela wo bahut rota tha.</p><p>Wo phir se future me ek hone ka sapna dekhne lage. Tithi ne kaha tha, pehle stable ho jao. Rohan ne socha, thik hai, main stable hounga, phir Tithi ko le jaunga. Usi ummeed par wo wait karne laga.</p></div>
-<div class="ch-page"><h2>Chapter 7</h2><p>Kuch saal baad jab Rohan free hua, wo Tithi ke paas gaya. Dil me bahut ummeed le kar gaya. Socha, ab Tithi ko sab bolega, ab sab thik hoga.</p><p>Us din surprise wait kar raha tha. Tithi ne kaha, wo apni zindagi me khush hai, is zindagi ko chhod kar wo jana nahi chahti. Baat sun kar Rohan ka dil toot gaya.</p><p>Rohan ko bola use bhi move on kar lena chahiye. Keh kar usne phone kaat diya, aur koi phone kabhi aaya hi nahi. Rohan ne bar bar phone kiya, lekin Tithi ne phir phone uthaya hi nahi. Rohan ki aakhri ummeed bhi khatam ho gayi.</p></div>
-<div class="ch-page"><h2>Chapter 8</h2><p>Move on kehne se kya ho jata hai? Agar move on karna itna aasan hota, to sab bhool jate. Rohan to bhool nahi paya.</p><p>Rohan is tarah wait karte karte ek din maansik santulan kho baitha. Pehle jo ladka sab ko hasata tha, wo ab chup chaap ho gaya. Khana, neend, sab chhod diya.</p><p>Ab wo raste me pagal jaisa pada rehta hai. Aur Tithi, Vishal aur Vivaan ke saath khush hai. Ek din kismat se Rohan ki halat Tithi ko pata chal gayi. Sun kar Tithi ka dil kaisa ho gaya, lekin tab tak bahut der ho chuki thi.</p></div>
-<div class="ch-page"><h2>Ses - Photo Aur Yaadein</h2><p>Rohan kabhi thik nahi hua. Ek din wo duniya chhod kar chala gaya. Chup chaap, bina koi shikayat kiye. Kisi ko dosh nahi diya.</p><p>Tithi ke paas reh gayi Rohan ki ek photo aur kuch yaadein. Photo ko Tithi ne almari me sambhal kar rakha hai. Kabhi kabhi sabke so jaane ke baad photo nikal kar dekhti hai, aur kehti hai, Rohan, tum hote to aaj sab kuch alag hota.</p><p>Rohan ke liye Tithi ke man me ek jagah sari zindagi rahegi. Koi janega nahi, sirf Tithi janegi, usne Rohan ko kitna pyaar kiya tha.</p><div class="moral">Insaan chala jata hai, lekin photo aur yaadein reh jati hain.<br>Pyaar ka matlab saath rehna nahi,<br>Pyaar ka matlab chale jaane ke baad bhi, kisi ki almari me, kisi ke dil me, ek photo ban kar zinda rehna hai.<br><br>❤️ - SAMAPT -</div></div>
+<h2>मन के इंसान - Rohan aur Tithi</h2>
+<p><b>Move On Kehne Se Kya Move On Ho Jata Hai?</b></p>
+<p><b>Character:</b><br>Rohan - रोहन<br>Tithi - तिथि<br>Vishal - विशाल<br>Vivaan - विवान (Tithi ka beta)</p>
+<div class="quote">Ye kitab un sab logo ke liye hai, jinhone sachcha pyaar karke bhi paya nahi.</div>
+<h2>Chapter 1</h2>
+<p>Rohan ek sadharan family ka ladka tha. Kam umar me job mil gaya. Bachpan se hi wo bahut zimmedar tha. Maa-baap ko khush rakhna hi uske jeevan ka sabse bada sapna tha.</p>
+<p>Prem karke shaadi ki. Pehle mahine sapne jaise the. Naya sansar, naye sapne, sab kuch sundar lag raha tha. Rohan sochta tha, ab jeevan thik ho jayega.</p>
+<p>Phir dheere dheere samajh aaya shaadi matlab sirf pyaar nahi, bahut zimmedari hai. Roz ka kharcha, parivaar ka dabav, sab milke Rohan thak gaya tha.</p>
+<p>Parivaar ke sabko khush rakhne ke liye Rohan khud ko kho raha tha. Phir bhi wo haste hue sab seh raha tha. Kisi ko samajhne nahi deta tha ki wo kitne dard me hai.</p>
+<h2>Chapter 2</h2>
+<p>Shaadi ke 1 saal baad se ghar me jhagda, roz ka apmaan shuru hua. Choti choti baat par jhagda, roz ki ashanti. Rohan ka mann toot raha tha.</p>
+<p>Isi beech unka ek baby boy hua. Rohan ne socha baby aane se sab thik ho jayega. Baby ko god me leke wo naye se jeena chahta tha.</p>
+<p>Par dabav aur badh gaya. Paise ki kami, sansar ka dabav, sab milke Rohan ka dum ghut raha tha. Raat ko neend nahi aati thi, sirf chinta hoti thi.</p>
+<p>Rohan andar se toot raha tha, par kisi ko bol nahi pata tha. Sab sochte the wo bahut khush hai, par andar se wo akela ho raha tha.</p>
+<h2>Chapter 3</h2>
+<p>Achanak us uljhe hue jeevan me Tithi naam ki ek ladki aayi. Wo unmarried thi, hasmukh ladki. Uski hasi me ek alag jaadu tha.</p>
+<p>Pehle sirf dosti thi. Par dheere dheere Rohan ne use sab bata diya. Apna dard, apne jeevan ki sab baatein. Tithi chup chap sunti thi, kabhi hasati thi, kabhi dilasa deti thi.</p>
+<p>Tab se wo bahut achhe dost ban gaye. Din bhar baat, raat der tak chat. Rohan phir se hasna seekh gaya tha.</p>
+<p>Rohan mann hi mann Tithi ko bahut pasand karta tha, phir bhi sharm ke mare bol nahi pata tha. Wo jaanta tha wo shaadi-shuda hai, ye pyaar galat ho sakta hai. Isliye mann ki baat mann me hi rakh deta tha.</p>
+<h2>Chapter 4</h2>
+<p>Ek din emotional hoke Tithi ne Rohan ko bol diya, wo use pyaar karti hai. Us din Rohan ka jeevan badal gaya. Wo samajh nahi paya hase ya roye.</p>
+<p>Rohan khushi se pagal ho gaya. Use laga itne din ka sab dard khatam ho gaya. Tithi ko pake use nayi zindagi mili.</p>
+<p>Sab dost kehte the, Tum dono made for each other ho. Sab unki jodi dekh ke khush hote the. Rohan ki aankhon me phir se sapne aa gaye the.</p>
+<p>Par Rohan jaanta tha, ye khushi zyada din nahi rahegi. Phir bhi wo din Rohan ke jeevan ke sabse sundar din the. Wo din wo kabhi bhool nahi payega.</p>
+<h2>Chapter 5</h2>
+<p>Wahan Vishal naam ka ek ladka aaya unke beech me.</p>
+<p>Achanak Tithi ne Rohan ko bataya, aaj uski shaadi hai. Ye sunkar Rohan ke pair ke neeche se zameen khisak gayi. Wo soch nahi paya Tithi ye kya bol rahi hai.</p>
+<p>Tithi ki shaadi wale din Rohan ko samajh nahi aa raha tha wo kya kare. Wo pagal jaisa kar raha tha. Baar baar phone haath me le raha tha, phir rakh de raha tha. Koi use rok nahi pa raha tha.</p>
+<p>Ant me seh nahi paya to us din bahut nasha karke so gaya Rohan.</p>
+<p>Agle din Tithi ki suhaag raat thi. Us din bhi Rohan bebas tha, kuch kar nahi paya. Sirf door se aansu bahaye. Apne pyaar ko dusre ke haath me saupna pada.</p>
+<h2>Chapter 6</h2>
+<p>Baad me ro-ro ke unhone phir se baat ki. Tithi ne kaha wo Rohan ko bhool nahi payi. Rohan bhi use bhool nahi paya.</p>
+<p>Dard seh nahi paya to Rohan ne ek din apne ghar me sab bata diya Tithi ke baare me. Usne socha sach bolne se mann halka hoga.</p>
+<p>Aur wahi thi Rohan ke jeevan ki sabse badi galti. Uske baad se Rohan ka jeevan narak ban gaya. Sabne use galat samjha, apmaan kiya.</p>
+<p>Rohan ka khana, neend sab band ho gaya. Wo akela ho gaya. Jinke liye usne sab kiya tha, unhone hi use door kar diya.</p>
+<h2>Chapter 7</h2>
+<p>Isi beech Tithi ke ghar me ek choti si jaan aayi - Vivaan. Vivaan ki khabar sunkar Rohan aur toot gaya.</p>
+<p>Usne socha, ab sach me Tithi dusre ki ho gayi. Vivaan ke saath Tithi ki nayi zindagi shuru hui. Rohan ki ab koi jagah nahi rahi.</p>
+<p>Par Tithi ko pyaar karta tha isliye use apna dard samajhne nahi deta tha. Wo Tithi ko kehta tha, tum khush raho, main thik hoon. Par andar se wo khatam ho raha tha.</p>
+<p>Wo phir se future me ek hone ka sapna dekhne lage. Tithi ne kaha tha, pehle stable ho jao. Rohan wait karne laga. Usne socha ek din sab thik hoga, ek din Tithi laut aayegi.</p>
+<h2>Chapter 8</h2>
+<p>Kuch saal baad, sab kuch se free hoke Rohan phir se life me stable hua. Khud ko sambhala, kaam me mann lagaya, ab wo poori tarah taiyaar tha Tithi ki zimmedari lene ke liye.</p>
+<p>Phir wo Tithi ke paas aaya, seene me ummeed leke. Socha, ab shayad sab thik hoga.</p>
+<p>Par us din surprise wait kar raha tha. Tithi ne kaha, wo apni zindagi me khush hai, ye zindagi chhod ke wo jana nahi chahti. Rohan ko bola usko bhi move on karna chahiye.</p>
+<p>Bolke phone kaat diya, aur kabhi phone aaya hi nahi. Rohan ki zindagi ki aakhri ummeed bhi khatam ho gayi.</p>
+<p>Move on kehne se kya ho jata hai? Rohan wait karte karte ek din maansik santulan kho baitha. Ab wo raste me pagal jaisa pada rehta hai.</p>
+<p>Ek din kismat se kisi aur se Tithi ko pata chala Rohan ki ye haalat. Sunkar Tithi ruk nahi payi. Wo daud ke gayi Rohan ke paas.</p>
+<p>Tithi Rohan ko le aayi. Uska treatment karane lagi. Har roz milne jaati thi, uske liye khana laati thi, dekhbhal karti thi. Tithi ne jaan laga di Rohan ko thik karne ki.</p>
+<p>Par Rohan ab thik hua hi nahi...</p>
+<p>Ek din Rohan chup chap duniya chhod ke chala gaya. Koi shikayat nahi ki. Kisi ko dosh nahi diya.</p>
+<h2>Ses - Photo Aur Yaadein</h2>
+<p>Tithi ke paas reh gayi Rohan ki ek photo aur kuch yaadein. Photo ko Tithi ne almari me sambhal kar rakha hai. Kabhi kabhi sabke so jaane ke baad photo nikal kar dekhti hai, aur kehti hai, Rohan, tum hote to aaj sab kuch alag hota.</p>
+<div class="moral">Insaan chala jata hai, lekin photo aur yaadein reh jati hain.<br>Pyaar ka matlab saath rehna nahi,<br>Pyaar ka matlab chale jaane ke baad bhi, kisi ki almari me, kisi ke dil me, ek photo ban kar zinda rehna hai.<br><br>❤️ - SAMAPT -</div>
 </div>
 
-<!-- ENGLISH -->
+<!-- ============ ENGLISH ============ -->
 <div id="box-en" class="lang-box">
-<div class="ch-page show"><h2>The Person of My Heart - Rohan and Tithi</h2><p><b>Does Saying Move On Really Mean You Can Move On?</b></p><p><b>Character:</b> Rohan, Tithi, Vishal, Vivaan</p><div class="quote">This book is for all those who loved truly but never got their love.</div><p>👉 Click Next to start the story</p></div>
-<div class="ch-page"><h2>Chapter 1</h2><p>Rohan was a boy from a simple family. He got a job at a very young age. He married the girl he loved. First days were very beautiful. Rohan thought now life will be settled.</p><p>But after 1 year of marriage, family problems, daily insults started. Small fights on small things happened daily. Rohan silently bore everything, told no one anything.</p><p>In between, they had a baby boy. Rohan thought baby will fix everything. Holding the baby, he started dreaming again.</p></div>
-<div class="ch-page"><h2>Chapter 2</h2><p>Suddenly, a girl named Tithi came into that troubled life. She was unmarried. At first meeting itself Rohan felt, this girl is different.</p><p>Rohan told her everything. His family pain, his heart's burden, everything. Tithi listened very carefully. Sometimes made him laugh, sometimes quietly consoled him.</p><p>From that day they became very good friends. Talked all day. Rohan liked Tithi very much in his heart, but out of shyness he could not tell her. He knew he was married, telling this would not be right.</p></div>
-<div class="ch-page"><h2>Chapter 3</h2><p>One day, being very emotional, Tithi told Rohan that she loves him. Hearing this, Rohan's heart started beating fast. He did not know what to say.</p><p>Rohan was overjoyed. After so many days of pain, it felt someone truly understood him. All friends used to say, You two are made for each other.</p><p>But Rohan knew, these happy days would not last long. So much trouble in his life, will he be able to hold this happiness? Still those days were the most beautiful days of Rohan's life.</p></div>
-<div class="ch-page"><h2>Chapter 4</h2><p>Then a man named Vishal came between them. At first Rohan did not understand who Vishal was. He thought Vishal was just a friend.</p><p>Suddenly Tithi told Rohan, today is her wedding. Hearing this, the ground slipped from under Rohan's feet. He kept asking again and again, Tithi are you joking?</p><p>Rohan was going mad. Next day was Tithi's wedding night. That day also Rohan was helpless. He only cried from far. He could not stop his love from going away.</p></div>
-<div class="ch-page"><h2>Chapter 5</h2><p>Later after crying a lot, they met again. Tithi said she could not forget Rohan. Rohan also said, he cannot live without Tithi.</p><p>But unable to bear this pain, one day Rohan told everything about Tithi at his home. He thought telling the truth will lighten his heart, everyone will understand him.</p><p>And that was the biggest mistake of Rohan's life. After that, Rohan's life became hell. Family, everyone misunderstood him. Daily insults, daily fights started.</p></div>
-<div class="ch-page"><h2>Chapter 6</h2><p>In between, a small life came into Tithi's house - Vivaan. Hearing about Vivaan, Rohan broke down even more. He thought, now Tithi truly belongs to someone else.</p><p>But because he loved Tithi so much, he never let her understand his pain. He told Tithi, you stay happy, I am fine. But at night alone he cried a lot.</p><p>They again started dreaming of being together in the future. Tithi had said, first become stable. Rohan thought, fine, I will become stable, then I will take Tithi away. With that hope he kept waiting.</p></div>
-<div class="ch-page"><h2>Chapter 7</h2><p>After a few years, when Rohan became free, he went to Tithi. He went with a lot of hope in his heart. He thought, now he will tell Tithi everything, now everything will be fine.</p><p>That day a surprise was waiting for Rohan. Suddenly Tithi told Rohan, she is happy in her life, she does not want to leave this life. Hearing this, Rohan's heart broke.</p><p>She told Rohan that he should also move on. Saying this, she cut the phone, and no phone ever came again. Rohan called again and again, but Tithi never picked up the phone again. Rohan's last hope also ended.</p></div>
-<div class="ch-page"><h2>Chapter 8</h2><p>Does saying move on really mean you can move on? If moving on was so easy, everyone would forget. Rohan could not forget.</p><p>While waiting like this, one day Rohan lost his mental balance. The boy who used to make everyone laugh, now became silent. He left food, sleep, everything.</p><p>Now he lies on the road like a madman. And Tithi is happy with Vishal and Vivaan. One day, by fate, Tithi came to know about Rohan's condition. Hearing it, Tithi's heart felt strange, but by then it was too late.</p></div>
-<div class="ch-page"><h2>The End - Photo and Memories</h2><p>Rohan never got well. One day he left this world. Silently, without any complaint. He blamed no one.</p><p>With Tithi remained one photo of Rohan and some memories. Tithi has kept that photo carefully in her almirah. Sometimes when everyone sleeps, she takes out the photo and looks at it, and says, Rohan, if you were there, today everything would have been different.</p><p>For Rohan, there will be a place in Tithi's heart for her whole life. No one will know, only Tithi will know, how much she loved Rohan.</p><div class="moral">People leave, but photos and memories remain.<br>Love does not mean staying together,<br>Love means even after leaving, living as a photo in someone's almirah, in someone's heart.<br><br>❤️ - THE END -</div></div>
+<h2>The Person of My Heart - Rohan and Tithi</h2>
+<p><b>Does Saying Move On Really Mean You Can Move On?</b></p>
+<p><b>Character:</b><br>Rohan<br>Tithi<br>Vishal<br>Vivaan - Vivaan (Tithi's son)</p>
+<div class="quote">This book is for all those who loved truly but never got their love.</div>
+<h2>Chapter 1</h2>
+<p>Rohan was a boy from a simple family. He got a job at a very young age. Since childhood he was very responsible. Keeping his parents happy was the biggest dream of his life.</p>
+<p>He married the girl he loved. The first months felt like a dream. New family, new dreams, everything felt beautiful. Rohan thought, now life will be fine.</p>
+<p>Then slowly he understood marriage is not only love, it is a lot of responsibility. Daily expenses, family pressure, all together made Rohan tired.</p>
+<p>To keep everyone happy, Rohan was losing himself. Still he bore everything with a smile. He never let anyone know how much pain he was in.</p>
+<h2>Chapter 2</h2>
+<p>After 1 year of marriage, family fights, daily insults started. Fights on small things, daily unrest. Rohan's heart was breaking.</p>
+<p>In between they had a baby boy. Rohan thought everything will be fine after the baby comes. Holding the baby, he wanted to live again.</p>
+<p>But pressure increased more. Lack of money, family pressure, all together made it hard to breathe. At night he could not sleep, only worries remained.</p>
+<p>Rohan was breaking from inside, but he could not tell anyone. Everyone thought he was very happy, but inside he was becoming alone.</p>
+<h2>Chapter 3</h2>
+<p>Suddenly in that troubled life, a girl named Tithi came. She was unmarried, a happy girl. There was a different magic in her smile.</p>
+<p>At first it was only friendship. But slowly Rohan told her everything. His pain, everything about his life. Tithi listened quietly, sometimes made him laugh, sometimes comforted him.</p>
+<p>Since then they became very good friends. Talking all day, chatting till late night. Rohan learned to laugh again.</p>
+<p>Rohan liked Tithi a lot in his heart, but could not say it out of shyness. He knew he was married, this love could be wrong. So he kept his heart's words in his heart.</p>
+<h2>Chapter 4</h2>
+<p>One day being emotional, Tithi told Rohan that she loves him. That day Rohan's life changed. He could not understand whether to laugh or cry.</p>
+<p>Rohan was overwhelmed with happiness. He felt all his pain of so many days was over. Getting Tithi, he got a new life.</p>
+<p>All friends said, You two are made for each other. Everyone was happy seeing their pair. Dreams returned to Rohan's eyes again.</p>
+<p>But Rohan knew, this happiness will not last long. Still those days were the most beautiful days of Rohan's life. He will never forget those days.</p>
+<h2>Chapter 5</h2>
+<p>Then a boy named Vishal came between them.</p>
+<p>Suddenly Tithi told Rohan, today is her wedding. Hearing this, the ground slipped from under Rohan's feet. He could not think what Tithi was saying.</p>
+<p>On Tithi's wedding day, Rohan did not understand what to do. He was behaving like a mad man. Again and again he was picking up the phone, then keeping it down. No one could stop him.</p>
+<p>At last, unable to bear it, that day he drank a lot and fell asleep.</p>
+<p>Next day was Tithi's first night. That day also Rohan was helpless, he could do nothing. He just shed tears from far. He had to hand over his love to someone else.</p>
+<h2>Chapter 6</h2>
+<p>Later crying a lot, they contacted again. Tithi said she could not forget Rohan. Rohan also could not forget her.</p>
+<p>Unable to bear the pain, one day Rohan told everything at his home about Tithi. He thought telling the truth would lighten his heart.</p>
+<p>And that was the biggest mistake of Rohan's life. After that Rohan's life became hell. Everyone misunderstood him, insulted him.</p>
+<p>Rohan's food, sleep, everything stopped. He became alone. Those for whom he did everything, they pushed him away.</p>
+<h2>Chapter 7</h2>
+<p>In between, a little life came to Tithi's house - Vivaan. Hearing about Vivaan, Rohan broke down even more.</p>
+<p>He thought, now truly Tithi has become someone else's. With Vivaan, Tithi's new life started. There was no place left for Rohan.</p>
+<p>But because he loved Tithi, he never let her understand his pain. He told Tithi, you stay happy, I am fine. But inside he was ending.</p>
+<p>They again started dreaming of being together in the future. Tithi had said, first become stable. Rohan kept waiting. He thought one day everything will be fine, one day Tithi will return.</p>
+<h2>Chapter 8</h2>
+<p>After a few years, becoming free from everything, Rohan became stable again in life. He settled himself, focused on work, now he was fully ready to take Tithi's responsibility.</p>
+<p>Then he came to Tithi, with hope in his heart. He thought, now maybe everything will be fine.</p>
+<p>But that day a surprise was waiting. Tithi said, she is happy in her life, she does not want to leave this life. She told Rohan that he should also move on.</p>
+<p>Saying this, she cut the phone, and no phone ever came again. Rohan's last hope also ended.</p>
+<p>Does saying move on really mean you can move on? While waiting like this, one day Rohan lost his mental balance. Now he lies on the road like a madman.</p>
+<p>One day, by fate, Tithi came to know about Rohan's condition from someone else. Hearing it, Tithi could not stay. She ran to Rohan.</p>
+<p>Tithi brought Rohan with her. She started his treatment. She used to visit every day, bring food for him, take care of him. Tithi tried with all her heart to make Rohan healthy.</p>
+<p>But Rohan never became healthy again...</p>
+<p>One day Rohan quietly left this world. Without any complaint. Without blaming anyone.</p>
+<h2>The End - Photo and Memories</h2>
+<p>With Tithi remained one photo of Rohan and some memories. Tithi has kept that photo carefully in her almirah. Sometimes when everyone sleeps, she takes out the photo and looks at it, and says, Rohan, if you were there, today everything would have been different.</p>
+<div class="moral">People leave, but photos and memories remain.<br>Love does not mean staying together,<br>Love means even after leaving, living as a photo in someone's almirah, in someone's heart.<br><br>❤️ - THE END -</div>
 </div>
 
-<div class="page-nav">
-<button id="prevBtn" onclick="changePage(-1)">⬅️ Prev</button>
-<b id="pageNo">Page 1 / 10</b>
-<button id="nextBtn" onclick="changePage(1)">Next ➡️</button>
-</div>
 </div>
 <footer>© 2026 Moner Manush eBook</footer>
 <script>
-let curLang='bn'; let curPage=0;
 function showLang(l){
-curLang=l; curPage=0;
 document.querySelectorAll('.lang-box').forEach(d=>d.classList.remove('show'));
 document.getElementById('box-'+l).classList.add('show');
 document.querySelectorAll('.lang button').forEach(b=>b.classList.remove('active'));
 document.getElementById('b-'+l).classList.add('active');
-updatePage(); window.scrollTo(0,0);
-}
-function updatePage(){
-let pages=document.querySelectorAll('#box-'+curLang+' .ch-page');
-pages.forEach((p,i)=>p.classList.toggle('show',i===curPage));
-document.getElementById('pageNo').innerText='Page '+(curPage+1)+' / '+pages.length;
-document.getElementById('prevBtn').disabled=(curPage===0);
-document.getElementById('nextBtn').disabled=(curPage===pages.length-1);
 window.scrollTo(0,0);
 }
-function changePage(n){
-let pages=document.querySelectorAll('#box-'+curLang+' .ch-page');
-curPage=Math.max(0,Math.min(pages.length-1,curPage+n));
-updatePage();
-}
-updatePage();
 </script>
 </body>
 </html>
