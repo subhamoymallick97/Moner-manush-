@@ -3,100 +3,105 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Moner Manush</title>
+<title>Moner Manush - Rohan ar Tithi | Online eBook</title>
 <style>
-body{margin:0;font-family:Arial;background:#fff5f7;color:#333;text-align:center}
-header{background:#ff4d6d;color:white;padding:25px 10px}
-header h1{margin:0;font-size:32px}
-header p{margin:5px 0 0}
-nav{margin:15px 0}
-nav button{background:white;border:2px solid #ff4d6d;color:#ff4d6d;padding:10px 18px;margin:5px;border-radius:25px;font-size:16px;cursor:pointer}
-nav button.active{background:#ff4d6d;color:white}
-.card{background:white;margin:15px;padding:20px;border-radius:15px;box-shadow:0 2px 10px rgba(0,0,0,0.1);text-align:left}
-.card h2{color:#ff4d6d;margin-top:0}
-.card p{line-height:1.8;white-space:pre-line}
-.hidden{display:none}
-.home-btn{background:#ff4d6d;color:white;border:none;padding:14px 25px;border-radius:30px;font-size:18px;margin-top:20px;cursor:pointer}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#1a1a2e;color:#222}
+header{background:#111;color:#fff;padding:14px;text-align:center;position:sticky;top:0;z-index:10}
+header b{font-size:20px;color:#ffcc00}header p{font-size:12px;opacity:.8}
+.book{max-width:550px;margin:20px auto;background:#fffdf5;border-radius:12px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.5);min-height:600px;display:flex;flex-direction:column}
+.cover{width:100%;height:420px;object-fit:cover}
+.page{padding:25px;display:none;line-height:1.8;font-size:16px}
+.page.active{display:block}
+.page h2{font-size:22px;color:#c0392b;margin-bottom:12px}
+.page h3{font-size:18px;margin:15px 0 8px;color:#111}
+.page p{margin-bottom:12px;color:#444}
+.quote{background:#fff3cd;border-left:4px solid #ffcc00;padding:14px;border-radius:8px;margin:15px 0;font-style:italic}
+.moral{background:#111;color:#fff;padding:18px;border-radius:12px;text-align:center;line-height:1.7}
+.controls{display:flex;justify-content:space-between;padding:15px;background:#fff;border-top:1px solid #eee;position:sticky;bottom:0}
+.controls button{background:#111;color:#fff;border:none;padding:12px 20px;border-radius:25px;font-weight:bold;cursor:pointer}
+.controls button:disabled{opacity:.3}
+.progress{text-align:center;font-size:13px;color:#888;padding:8px}
+.share{text-align:center;padding:15px}
+.share button{background:#25D366;color:#fff;border:none;padding:11px 22px;border-radius:25px;font-weight:bold;cursor:pointer}
+footer{text-align:center;color:#888;font-size:12px;padding:20px}
 </style>
 </head>
 <body>
+<header><b>📖 Moner Manush eBook</b><p>Online eBook - Rohan ar Tithi</p></header>
 
-<header>
-<h1>❤️ Moner Manush ❤️</h1>
-<p>Tomar jonno lekha kichu kotha</p>
-</header>
+<div class="book">
+<!-- PAGE 1 COVER -->
+<div class="page active">
+<img class="cover" src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=800" alt="Cover">
+<h2 style="text-align:center;margin-top:15px">Moner Manush</h2>
+<p style="text-align:center"><b>Rohan ar Tithi</b><br>Move On Bollei Ki Move On Kora Jay?</p>
+<p style="text-align:center;font-size:14px;color:#888">Ekta sotti valobasar golpo<br>Page ultiye poro →</p>
+<div class="quote">Ei boi ta sei sob manush er jonno,<br>Jara sotti valobeseo peye othe ni.</div>
+</div>
 
-<nav>
-<button onclick="show('home')" id="b-home" class="active">Home</button>
-<button onclick="show('kobita')" id="b-kobita">Kobita</button>
-<button onclick="show('chithi')" id="b-chithi">Chithi</button>
-</nav>
+<!-- PAGE 2 -->
+<div class="page">
+<h2>Chapter 1: Rohan</h2>
+<p>Rohan chilo ekta samanno family r chele. Kom boyosei job peyechilo. Prem kore biye korechilo. Kintu biyer 1 bochor por theke paribarik jhamela, roj kar opoman. Sojjo korte korte jibon cholchilo.</p>
+<p>Er modhye tader ekta baby boy holo. Chele tar mukh dekhe Rohan vabto, or jonno holeo beche thakte hobe. Kintu mon ta vitore vitore more jacchilo.</p>
+<h3>Chapter 2: Tithi Elo</h3>
+<p>Hothat oi jhamelar jibon e Tithi bole ekta meyer agomon holo. Se chilo unmarried. Rohan take sob bole dilo tar jibon er bapare. Sei theke tara khub valo bondhu holo.</p>
+<p>Rohan mone mone Tithi ke khub pochondo korto, emon ki take dekheo ni, tobuo lojja te bolte parto na.</p>
+</div>
 
-<div id="home">
-<div class="card" style="text-align:center">
-<h2>Welcome 🤍</h2>
-<p style="text-align:center">Ei website ta sudhu tomar jonno banano.
-Upor theke Kobita te click koro.</p>
-<button class="home-btn" onclick="show('kobita')">Kobita Poro 💌</button>
+<!-- PAGE 3 -->
+<div class="page">
+<h2>Chapter 3: Prem</h2>
+<p>Ekdin khub emotional hoye Tithi Rohan ke bole fello, se take valobase. Rohan khusi te attohara. Kodin besh cholchilo tader prem.</p>
+<p>Sob friends ra bolto, "Tomra made for each other." Kintu Rohan janto, ei khusir din khub besi din thakbe na.</p>
+<h3>Chapter 4: Vishal Elo</h3>
+<p>Sekhane Vishal bole ekjon elo tader majhkhane. Hothat Tithi janai Rohan ke, aj tar biye. Rohan ki korbe bujhte parchilo na. Pagol er moto korchilo. Onek nesha kore sedin ta ghumiye porlo. Porer din Tithi r fulsojja. Sedino Rohan osohai.</p>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page">
+<h2>Chapter 5: Sobcheye Boro Vul</h2>
+<p>Pore onek kannakati kore tara abar jogajog korlo. Kintu ei kosto sojjo korte na pere Rohan ekdin nijer barite sob bole dilo Tithi r bapare. Ar setai chilo Rohan er jibon er sobcheye boro vul. Tarpor theke Rohan er jibon hoye gelo norok.</p>
+<h3>Chapter 6: Abar Sopno</h3>
+<p>Er modhye Tithi r ghore ekta chotto pran ase. Seta sune Rohan aro venge porlo. Kintu Tithi ke khub valobasto bole take nijer kosto bujhte dito na.</p>
+<p>Sob kichur modhye tara abar o future a ek hobar sopno dekhte laglo. Tithi bolechilo, age stable hou. Rohan sobai ke chere beronor steps nite laglo, ei asa te je tar Tithi take fele debe na.</p>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page">
+<h2>Chapter 7: Surprise</h2>
+<p>Kichu bochor por jokhon Rohan free holo, se Tithi r kache gelo, ei asa niye je ebar se toiri Tithi r daitto nebar jonno.</p>
+<p>Seddin Rohan er jonno ekta surprise wait korchilo. Tithi hothat Rohan ke bollo, tar jibon e se sukhi, ei jibon fele se jete chai na. Rohan ke bollo tar o move on kora uchit. Bole se phone kete dilo, ar kono phone kono din elo na.</p>
+<h3>Chapter 8: Rohan Hariye Gelo</h3>
+<p>Move on bollei ki kora jay? Rohan ei vabe wait korte korte ekdin manosik varsommo hariye fello. Ekhon se rastai pagol er moto pore thake.</p>
+<p>Ar Tithi, Vishal ar chele Indra ke niye sukhi. Mone pore Rohan er kotha, kintu tao ei vebe vule jay je seo hoyto jibon e valo ache. Kintu ekdin vagger jore Rohan er obostha Tithi jante pare.</p>
+</div>
+
+<!-- PAGE 6 SES -->
+<div class="page">
+<h2>Ses Chapter: Photo Ar Smriti</h2>
+<p>Rohan ar kono din valo holo na. Ekdin se prithibi chere chole gelo. Chup chap, kono ovijog na kore. Tithi r kache roye gelo Rohan er ekta photo ar kichu smriti.</p>
+<p>Photo ta Tithi almari te jotno kore rekhe diyeche. Majhe majhe sobai ghumiye porle photo ta ber kore dekhe, ar bole, "Rohan, tumi thakle aj sob ta onno rokom hoto."</p>
+<div class="moral"><b>ITI KOTHA</b><br><br>Manush chole jay, kintu photo ar smriti roye jay.<br>Valobasa mane sathe thaka noy,<br>Valobasa mane chole jawar poreo,<br>Karor almari te, karor mon e,<br>Ekta photo hoye beche thaka.<br><br>❤️ - SES -</div>
+<p style="text-align:center;margin-top:15px">Golpo ta kemon laglo? Bondhu der sathe share koro.</p>
+</div>
+
+<div class="progress" id="prog">Page 1 / 6</div>
+<div class="controls">
+<button id="prevBtn" onclick="go(-1)" disabled>⬅ Age</button>
+<button id="nextBtn" onclick="go(1)">Pore ➡</button>
 </div>
 </div>
 
-<div id="kobita" class="hidden">
-<div class="card">
-<h2>1. Tomar Jibon Tomay Firiye Dilam</h2>
-<p>Tomar jibon tomay firiye dilam,
-Amar jototuku chilo, sob tuku dilam.
-
-Tumi haslei amar sokal hoy,
-Tumi kandale amar rat furoy.
-
-Tumi dure geleo, moner kache thako,
-Tumi na thakleo, amar hoye thako.</p>
-</div>
-
-<div class="card">
-<h2>2. Ochena Bristi</h2>
-<p>Ochena bristi te bheja sei din,
-Tomar hat dhore hat te cheyechilam.
-
-Bristi thameni, tumi o thamoni,
-Moner vitore tumi ekhono roye gecho.</p>
-</div>
-
-<div class="card">
-<h2>3. Moner Manush</h2>
-<p>Tumi amar moner manush,
-Tomay chara sob faka lage.
-
-Tumi aslei mon ta bhore jay,
-Tumi haslei duniya ta sundor lage.</p>
-</div>
-</div>
-
-<div id="chithi" class="hidden">
-<div class="card">
-<h2>Ekta Chithi Tomar Jonno 💌</h2>
-<p>Priyo,
-
-Jani onek kotha bola hoyni.
-Kintu ei tuku jeno, tumi amar kache onek dami.
-
-Valo theko, hasi mukhe theko.
-- Tomar Moner Manush</p>
-</div>
-</div>
+<div class="share"><button onclick="alert('Link ta copy kore bondhu der pathao!')">📤 Share Koro - WhatsApp</button></div>
+<footer>© 2026 Moner Manush eBook - Sob Golpo Amader Nijer Lekha</footer>
 
 <script>
-function show(id){
-document.getElementById('home').classList.add('hidden');
-document.getElementById('kobita').classList.add('hidden');
-document.getElementById('chithi').classList.add('hidden');
-document.getElementById(id).classList.remove('hidden');
-document.getElementById('b-home').classList.remove('active');
-document.getElementById('b-kobita').classList.remove('active');
-document.getElementById('b-chithi').classList.remove('active');
-document.getElementById('b-'+id).classList.add('active');
-}
+let cur=0;let pages=document.querySelectorAll('.page');
+function show(){pages.forEach((p,i)=>p.classList.toggle('active',i===cur));document.getElementById('prog').innerText='Page '+(cur+1)+' / '+pages.length;document.getElementById('prevBtn').disabled=cur===0;document.getElementById('nextBtn').innerText=cur===pages.length-1?'Ses ❤️':'Pore ➡';window.scrollTo(0,0);}
+function go(n){cur=Math.max(0,Math.min(pages.length-1,cur+n));show();}
+show();
 </script>
 </body>
 </html>
