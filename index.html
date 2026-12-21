@@ -13,15 +13,17 @@ header b{color:#ffcc00;font-size:20px}
 .lang button{padding:10px 18px;border:none;border-radius:20px;font-weight:bold;background:#444;color:#fff}
 .lang button.active{background:#ffcc00;color:#111}
 .book{max-width:550px;margin:15px auto;background:#fffdf5;border-radius:12px;overflow:hidden;padding:0}
-.cover-img{width:100%;height:auto;display:block}
+.cover-wrap{position:relative}
+.cover-img{width:100%;height:420px;object-fit:cover;display:block}
+.cover-text{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;padding:35px 18px 18px;text-align:center}
+.cover-text h1{font-size:28px;color:#ffcc00}
 .lang-box{padding:22px;line-height:1.9;display:none}
-.lang-box.show{display:block}
+.lang-box.show{display:block !important}
 .book h2{color:#c0392b;margin:22px 0 8px;border-bottom:2px solid #ffcc00;padding-bottom:5px}
 .book p{color:#444;margin-bottom:12px}
 .quote{background:#fff3cd;border-left:4px solid #ffcc00;padding:12px;border-radius:8px;font-style:italic}
 .moral{background:#111;color:#fff;padding:16px;border-radius:12px;text-align:center;margin-top:15px}
 footer{text-align:center;color:#888;font-size:12px;padding:18px}
-.lang-box.show{display:block !important}
 </style>
 </head>
 <body>
@@ -32,7 +34,12 @@ footer{text-align:center;color:#888;font-size:12px;padding:18px}
 <button id="b-en" onclick="showLang('en')">English</button>
 </div>
 <div class="book">
-<img class="cover-img" src="cover.jpg" alt="Moner Manush Cover">
+<div class="cover-wrap">
+<img class="cover-img" src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=900" alt="Moner Manush Cover">
+<div class="cover-text"><h1>Moner Manush</h1><p>Rohan ar Tithi<br>Move On Bollei Ki Move On Kora Jay?</p></div>
+</div>
+
+<!-- BENGALI -->
 <div id="box-bn" class="lang-box show">
 <h2>Moner Manush - Rohan ar Tithi</h2>
 <p><b>Move On Bollei Ki Move On Kora Jay?</b></p>
@@ -75,6 +82,8 @@ footer{text-align:center;color:#888;font-size:12px;padding:18px}
 <p>Photo ta Tithi almari te jotno kore rekhe diyeche. Majhe majhe sobai ghumiye porle photo ta ber kore dekhe, ar bole, Rohan, tumi thakle aj sob ta onno rokom hoto.</p>
 <div class="moral">Manush chole jay, kintu photo ar smriti roye jay.<br>Valobasa mane sathe thaka noy,<br>Valobasa mane chole jawar poreo, karor almari te, karor mon e, ekta photo hoye beche thaka.<br><br>❤️ - SES -</div>
 </div>
+
+<!-- HINDI -->
 <div id="box-hi" class="lang-box">
 <h2>मन के इंसान - Rohan aur Tithi</h2>
 <p><b>Move On Kehne Se Kya Move On Ho Jata Hai?</b></p>
@@ -111,4 +120,64 @@ footer{text-align:center;color:#888;font-size:12px;padding:18px}
 <h2>Chapter 8</h2>
 <p>Kuch saal baad jab Rohan free hua, wo Tithi ke paas gaya. Man me bahut umeed lekar gaya tha, socha tha ab shayad sab thik ho jayega. Us din surprise wait kar raha tha.</p>
 <p>Tithi ne kaha, wo apni zindagi me khush hai, is zindagi ko chhod kar wo jana nahi chahti. Rohan ko bola use bhi move on kar lena chahiye. Keh kar usne phone kaat diya, aur koi phone kabhi aaya hi nahi. Rohan wahi khada raha, kya kare samajh nahi aaya.</p>
-<p>Move on kehne se kya ho jata hai? Rohan is tarah wait karte karte ek din maansik santulan kho baitha. Ab wo raste me pagal jaisa
+<p>Move on kehne se kya ho jata hai? Rohan is tarah wait karte karte ek din maansik santulan kho baitha. Ab wo raste me pagal jaisa pada rehta hai. Aur Tithi, Vishal aur Indra ke saath khush hai. Ek din kismat se Rohan ki halat Tithi ko pata chal gayi.</p>
+<h2>Ses - Photo Aur Yaadein</h2>
+<p>Rohan kabhi thik nahi hua. Ek din wo duniya chhod kar chala gaya. Chup chaap, bina koi shikayat kiye. Tithi ke paas reh gayi Rohan ki ek photo aur kuch yaadein.</p>
+<p>Photo ko Tithi ne almari me sambhal kar rakha hai. Kabhi kabhi sabke so jaane ke baad photo nikal kar dekhti hai, aur kehti hai, Rohan, tum hote to aaj sab kuch alag hota.</p>
+<div class="moral">Insaan chala jata hai, lekin photo aur yaadein reh jati hain.<br>Pyaar ka matlab saath rehna nahi,<br>Pyaar ka matlab chale jaane ke baad bhi, kisi ki almari me, kisi ke dil me, ek photo ban kar zinda rehna hai.<br><br>❤️ - SAMAPT -</div>
+</div>
+<div id="box-en" class="lang-box">
+<h2>The Person of My Heart - Rohan and Tithi</h2>
+<p><b>Does Saying Move On Really Mean You Can Move On?</b></p>
+<p><b>Character:</b><br>Rohan<br>Tithi<br>Vishal<br>Indra - Indra (Tithi's son)</p>
+<div class="quote">This book is for all those who loved truly but never got their love.</div>
+<h2>Chapter 1</h2>
+<p>Rohan was a boy from a simple family. He grew up in a very simple way, there was no luxury. He got a job at a very young age, he wanted to stand on his own feet. He wanted to bring a smile to his family's face.</p>
+<p>At that age he married the girl he loved. He thought, if the person he loves is beside him, all pain will end. The first few months were like a dream, laughter, joy, a new family.</p>
+<p>But slowly he understood, marriage does not mean only love, marriage means a lot of responsibility, a lot of pressure, keeping many people's hearts. Still he was bearing everything silently.</p>
+<h2>Chapter 2</h2>
+<p>After 1 year of marriage, family problems started. Daily quarrels over small things, insults, taunts. Rohan could not find peace even after returning from office, as soon as he entered home his heart became sad.</p>
+<p>In between, they had a baby boy. Rohan thought, maybe after the baby comes everything will become fine, everyone will become a little soft. But the opposite happened, the pressure increased even more. He could not tell his pain to anyone.</p>
+<p>At night he used to go and sit quietly on the roof. In his mind he used to think, is this life? Can one live with so much pain? Still, looking at his son's face, he used to forget everything.</p>
+<h2>Chapter 3</h2>
+<p>Suddenly, a girl named Tithi came into that troubled life. She was unmarried, cheerful, lively girl. At first Rohan did not want to tell her anything, but his heart could not hold it anymore.</p>
+<p>Rohan told her everything, his family's pain, his unsaid words. Tithi listened very attentively, she did not judge. From that day they became very good friends.</p>
+<p>Rohan liked Tithi very much in his heart, but out of shyness he could not tell her. He knew, he is married, this love has no future. Still the heart does not listen to anyone.</p>
+<h2>Chapter 4</h2>
+<p>One day, being very emotional, Tithi told Rohan that she loves him. At first Rohan could not believe it. It felt like he was dreaming. He was overjoyed.</p>
+<p>All friends used to say, You two are made for each other. Seeing them together everyone became happy. Light came back into Rohan's life, he had learned to laugh again, he wanted to live again.</p>
+<p>But Rohan knew, these happy days would not last long. Because this society, this family, this situation will never let them be together. Still he wanted to live holding those moments.</p>
+<h2>Chapter 5</h2>
+<p>Then a man named Vishal came between them. Rohan could not understand at all, when what happened. Suddenly Tithi told Rohan, today is her wedding. Hearing this, the ground slipped from under Rohan's feet.</p>
+<p>Rohan could not understand what to do. He was going mad, calling, crying, but there was nothing to do. Next day was Tithi's wedding night. That day also Rohan was helpless, only tears were falling from his eyes.</p>
+<p>That night was the longest night of Rohan's life. He could not sleep the whole night, again and again only Tithi's memories were coming.</p>
+<h2>Chapter 6</h2>
+<p>Later after crying a lot, they met again. Both were broken, both were in pain. But unable to bear this pain, one day Rohan told everything about Tithi at his home.</p>
+<p>And that was the biggest mistake of Rohan's life. After that, Rohan's life became hell. Everyone at home started looking at him with suspicion, insulting him, taunting him at every word.</p>
+<p>Rohan then understood, true words should not always be told to everyone. Some words should be kept inside the heart, otherwise that truth one day becomes a thorn in the throat.</p>
+<h2>Chapter 7</h2>
+<p>In between, a small life came into Tithi's house. Hearing that, Rohan broke down even more. It felt like now everything is over, now Tithi has become completely someone else's.</p>
+<p>But because he loved Tithi so much, he never let her understand his pain. Even though his chest was bursting, he used to talk with a smile on his face. They again started dreaming of being together in the future.</p>
+<p>Tithi had said, first become stable, stand on your own feet, then we will see. Rohan started living holding that one word, waiting day after day.</p>
+<h2>Chapter 8</h2>
+<p>After a few years, when Rohan became free, he went to Tithi. He went with a lot of hope in his mind, thought maybe now everything will be fine. That day a surprise was waiting for Rohan.</p>
+<p>Suddenly Tithi told Rohan, she is happy in her life, she does not want to leave this life. She told Rohan that he should also move on. Saying this, she cut the phone, and no phone ever came again. Rohan stood there, he did not understand what to do.</p>
+<p>Does saying move on really mean you can move on? While waiting like this, one day Rohan lost his mental balance. Now he lies on the road like a madman. And Tithi is happy with Vishal and Indra. One day, by fate, Tithi came to know about Rohan's condition.</p>
+<h2>The End - Photo and Memories</h2>
+<p>Rohan never got well. One day he left this world. Silently, without any complaint. With Tithi remained one photo of Rohan and some memories.</p>
+<p>Tithi has kept that photo carefully in her almirah. Sometimes when everyone sleeps, she takes out the photo and looks at it, and says, Rohan, if you were there, today everything would have been different.</p>
+<div class="moral">People leave, but photos and memories remain.<br>Love does not mean staying together,<br>Love means even after leaving, living as a photo in someone's almirah, in someone's heart.<br><br>❤️ - THE END -</div>
+</div>
+</div>
+<footer>© 2026 Moner Manush eBook</footer>
+<script>
+function showLang(l){
+document.querySelectorAll('.lang-box').forEach(d=>d.classList.remove('show'));
+document.getElementById('box-'+l).classList.add('show');
+document.querySelectorAll('.lang button').forEach(b=>b.classList.remove('active'));
+document.getElementById('b-'+l).classList.add('active');
+window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
