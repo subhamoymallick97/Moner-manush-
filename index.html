@@ -190,7 +190,13 @@ function showLang(l){curLang=l;document.getElementById('b-bn').classList.toggle(
 function getPages(){let box=curBook===1?document.getElementById('box-'+curLang):document.getElementById('box2-'+curLang);return box?box.querySelectorAll('.ch-page'):[]}
 function updatePages(){let pages=getPages();pages.forEach((p,i)=>p.classList.toggle('show',i===curPage));let prev=document.getElementById(curBook===1?'prev1':'prev2');let next=document.getElementById(curBook===1?'next1':'next2');let cnt=document.getElementById(curBook===1?'count1':'count2');if(prev)prev.disabled=curPage===0;if(next)next.disabled=curPage===pages.length-1;if(cnt)cnt.innerText='Pata '+(curPage+1)+' / '+pages.length;window.scrollTo({top:0,behavior:'smooth'});}
 function goPage(n){let pages=getPages();let np=curPage+n;if(np<0||np>=pages.length)return;curPage=np;updatePages();}
-showBook(1);
+// Pinterest theke asle sudhu Untold Love khulbe
+let urlBook = new URLSearchParams(window.location.search).get('book');
+if(urlBook == '2'){
+  showBook(2);
+} else {
+  showBook(1);
+}
 </script>
 </body>
 </html>
